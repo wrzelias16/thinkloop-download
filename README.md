@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/wrzelias16/thinkloop-download/releases/latest/download/Synapse-Setup.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20Herunterladen-Synapse--Setup.exe-1f6bff?style=for-the-badge" alt="Herunterladen"></a>
+  <a href="https://github.com/wrzelias16/thinkloop-download/releases/latest/download/ThinkLoop-AI-Setup.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20Herunterladen-ThinkLoop--AI--Setup.exe-1f6bff?style=for-the-badge" alt="Herunterladen"></a>
 </p>
 
 ---
@@ -33,9 +33,9 @@ ThinkLoop AI (früher *Synapse*) ist eine Desktop-App für Windows, mit der KI-M
 ## Status
 
 <p>
-  <img src="https://img.shields.io/badge/Funktionen-55%25-555?labelColor=555&color=bb8009" alt="Funktionen 55 %">
-  <img src="https://img.shields.io/badge/fertig-76-2ea043" alt="76 fertig">
-  <img src="https://img.shields.io/badge/in%20Arbeit-6-d29922" alt="6 in Arbeit">
+  <img src="https://img.shields.io/badge/Funktionen-56%25-555?labelColor=555&color=bb8009" alt="Funktionen 56 %">
+  <img src="https://img.shields.io/badge/fertig-78-2ea043" alt="78 fertig">
+  <img src="https://img.shields.io/badge/in%20Arbeit-5-d29922" alt="5 in Arbeit">
   <img src="https://img.shields.io/badge/geplant-56-3d444d" alt="56 geplant">
   <img src="https://img.shields.io/badge/Chat--Modelle-13-3d8bff" alt="13 Chat-Modelle">
   <img src="https://img.shields.io/badge/Engine-llama.cpp-555" alt="Engine llama.cpp">
@@ -46,7 +46,7 @@ ThinkLoop AI (früher *Synapse*) ist eine Desktop-App für Windows, mit der KI-M
 
 ## Installieren
 
-1. **[Synapse-Setup.exe herunterladen](https://github.com/wrzelias16/thinkloop-download/releases/latest/download/Synapse-Setup.exe)** und ausführen.
+1. **[ThinkLoop-AI-Setup.exe herunterladen](https://github.com/wrzelias16/thinkloop-download/releases/latest/download/ThinkLoop-AI-Setup.exe)** und ausführen.
    Windows warnt evtl. *„Der Computer wurde durch Windows geschützt“* → **Weitere Informationen** → **Trotzdem ausführen** (die App ist noch nicht signiert).
 2. Beim ersten Start Vor- und Nachnamen eingeben und auf die Freigabe warten.
 3. **Einstellungen › Dieser PC** → Engine einrichten (wird für deine Grafikkarte vorgeschlagen).
@@ -76,6 +76,12 @@ Die App zeigt bei jedem Modell, ob es in deinen Grafikspeicher passt.
 | Grafikkarte | keine (dann nur kleine Modelle, langsam) | NVIDIA, AMD oder Intel mit 8 GB+ Grafikspeicher |
 | Arbeitsspeicher | 8 GB | 16 GB+ |
 | Speicherplatz | 5 GB frei | 30 GB+ für mehrere Modelle |
+
+## Neu in 0.2.1
+
+- Neuer Name überall: **ThinkLoop AI** (Startmenü, Installer, Texte).
+- Logo in der App (fehlte in 0.2.0).
+- Mehr Schutz: Die Freigabe lässt sich nicht mehr umgehen.
 
 ## Neu in 0.2.0
 

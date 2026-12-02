@@ -30,8 +30,6 @@ ThinkLoop AI (früher *Synapse*) ist eine Desktop-App für Windows, mit der KI-M
 - **Modelle von Google, Alibaba, Mistral, IBM, Microsoft und OpenAI** – mit einem Klick laden, jeder Download wird per Prüfsumme kontrolliert.
 - **Eigene Modelle** – jedes GGUF-Modell von Hugging Face per Link hinzufügen.
 
-<p align="center"><img src=".github/start.png" alt="Startseite" width="820"></p>
-
 ## Status
 
 <p>
@@ -55,8 +53,6 @@ ThinkLoop AI (früher *Synapse*) ist eine Desktop-App für Windows, mit der KI-M
 Updates kommen danach von selbst: Über *Einstellungen* erscheint **„Neue Version … verfügbar“** – ein Klick, fertig.
 
 ## Modelle
-
-<p align="center"><img src=".github/modelle.png" alt="Modelle entdecken" width="820"></p>
 
 | Firma | Modelle | Download |
 |---|---|---|
@@ -89,6 +85,11 @@ Die App zeigt bei jedem Modell, ob es in deinen Grafikspeicher passt.
 ## Datenschutz
 
 Chats, Projekte und Anhänge liegen nur auf deinem PC. Die Modelle rechnen auf deiner Grafikkarte – nichts davon geht an einen KI-Anbieter. Internet braucht die App nur zum Herunterladen von Modellen und Updates und für die Anmeldung beim Start.
+
+## Screenshots
+
+<p align="center"><img src=".github/start.png" alt="Startseite" width="820"></p>
+<p align="center"><img src=".github/modelle.png" alt="Modelle entdecken" width="820"></p>
 
 ---
 

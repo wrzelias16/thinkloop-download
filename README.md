@@ -77,6 +77,12 @@ Die App zeigt bei jedem Modell, ob es in deinen Grafikspeicher passt.
 | Arbeitsspeicher | 8 GB | 16 GB+ |
 | Speicherplatz | 5 GB frei | 30 GB+ für mehrere Modelle |
 
+## Neu in 0.2.3
+
+- **Expert arbeitet in deinem Ordner:** Ordner wählen, dann liest und ändert die KI dort Dateien und führt Befehle aus – vorher fragt sie nach (Löschen und gefährliche Befehle immer). Jede Änderung lässt sich zurücknehmen.
+- **Terminal** (PowerShell) rechts neben dem Chat.
+- Die Subagents im Expert-Modus sind dafür raus.
+
 ## Neu in 0.2.2
 
 - Das Programm heißt jetzt auch auf dem PC **ThinkLoop AI** – Chats und Modelle bleiben beim Update erhalten.

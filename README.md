@@ -77,6 +77,15 @@ Die App zeigt bei jedem Modell, ob es in deinen Grafikspeicher passt.
 | Arbeitsspeicher | 8 GB | 16 GB+ |
 | Speicherplatz | 5 GB frei | 30 GB+ für mehrere Modelle |
 
+## Neu in 0.2.2
+
+- Das Programm heißt jetzt auch auf dem PC **ThinkLoop AI** – Chats und Modelle bleiben beim Update erhalten.
+- Aufgeräumte Seitenleiste: Chat und Expert als Symbole oben, Kategorien zum Einklappen, neue Kategorie per Rechtsklick.
+- Fragen der KI kommen als Karte zum Anklicken – auch, wenn du dir ein Quiz stellen lässt.
+- Kleine Modelle schreiben Rezepte, Listen und Texte nicht mehr in Code-Felder.
+- Updates zeigen sich nur noch ruhig unten links, ohne Hinweis-Fenster.
+- Ruhigere Schrift überall.
+
 ## Neu in 0.2.1
 
 - Neuer Name überall: **ThinkLoop AI** (Startmenü, Installer, Texte).
